@@ -1,4 +1,5 @@
-![LaLa-logo](https://user-images.githubusercontent.com/60464237/201077148-4057d4e4-0669-47b7-bdcf-0e4367fd20db.png)
+![LaLa-logo](https://user-images.githubusercontent.com/60464237/201223970-efe33020-7f6f-4c7e-b050-7aade7cabb2b.png)
+
 
 책을 대여하기 위해서 도서관을 이용해야 하고, 신간 책 등을 확인하려면 서점을 가야 합니다. <br>
 대체로 신간도서는 도서관에 없는 경우가 있기 때문에 대여를 위해 신간도서를 신청해야 하고, 신청 후 기다려야 하는 번거로움이 있습니다. <br>

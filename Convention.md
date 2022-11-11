@@ -59,8 +59,7 @@
 - 본문은 영문 기준 72자마다 줄 바꾼다.
 - 본문은 `어떻게` 보다 `무엇을`, `왜`에 맞춰 작성한다.
 
-#### Commit Message Emojis
-
+Commit Message Emojis
 <details>
 <summary>Emojis</summary>
 <br>

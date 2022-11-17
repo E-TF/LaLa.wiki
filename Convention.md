@@ -16,7 +16,8 @@
 * hotfit: 배포 후 발생한 버그를 수정하는 브랜치
 
 참고 및 출처
-* [우린 Git-flow를 사용하고 있어요](https://techblog.woowahan.com/2553)
+<br>
+[우린 Git-flow를 사용하고 있어요](https://techblog.woowahan.com/2553)
 
 ## Git Commit Message Convention
 1. Commit Message Structure

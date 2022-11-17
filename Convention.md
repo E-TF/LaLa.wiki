@@ -7,6 +7,13 @@
   [Naver Hackday Convention](https://naver.github.io/hackday-conventions-java)
 
 ## Git-flow Branch 전략
+![Git-flow 브랜치 전략](https://user-images.githubusercontent.com/60464237/202360487-2b1f5c61-eaf8-46e2-b02f-3d4f42c156b7.png)
+
+* Main: 서비스 출시할 브랜치
+* develop: 다음 버전을 개발하는 브랜치, 기능 개발 구현이 완료될 경우 main 브랜치에 merge 한다.
+* feature: 기능 개발 브랜치
+* release: 배포를 준비할 때 사용될 브랜치
+* hotfit: 배포 후 발생한 버그를 수정하는 브랜치
 
 참고 및 출처
 * [우린 Git-flow를 사용하고 있어요](https://techblog.woowahan.com/2553)

@@ -1,4 +1,5 @@
-[![LaLa](https://user-images.githubusercontent.com/60464237/202316914-39f48bb1-e0f9-4053-8fa3-1f86d1ba1700.png)](https://www.erdcloud.com/p/fG5abGbvXP79MGnpN)
+![erd](https://user-images.githubusercontent.com/60464237/204125578-0bb4db7d-c4b8-4e76-9b2d-ff20e9218b07.png)
+
 > 이미지를 클릭하면 ERD 설계 Link로 이동합니다. <br>
 (클릭 시 페이지 이동이 아닌 새 탭으로 보려면 Ctrl + 마우스클릭으로 보시면 됩니다.)
 
